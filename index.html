@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<style>
+    /* Stack flex items vertically on screens smaller than 768px */
+    @media (max-width: 768px) {
+        .flex-stack-mobile {
+            flex-direction: column !important;
+        }
+    }
+</style>
+
+<body>
+    <div class="container">
+        <div class="d-flex gap-3 h-25 mb-2 mt-2 flex-stack-mobile">
+            <div class="bg-success rounded flex-fill" style="height:150px;"></div>
+            <div class="bg-success rounded flex-fill" style="height:150px;"></div>
+            <div class="bg-success rounded flex-fill" style="height:150px;"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="d-flex gap-3 h-25 mb-2 flex-stack-mobile">
+            <div class="bg-primary rounded flex-fill" style="height:150px;"></div>
+            <div class="bg-primary rounded flex-fill" style="height:150px;"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="d-flex gap-3 h-25 flex-stack-mobile">
+            <div class="bg-danger rounded flex-fill" style="height:200px;"></div>
+        </div>
+    </div>
+
+</body>
+
+</html>
